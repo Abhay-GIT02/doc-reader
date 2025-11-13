@@ -1,0 +1,107 @@
+﻿filename,filepath,filetype,file_size_mb,created_date,modified_date,extraction_method,ocr_used,ocr_quality,content,content_length,word_count,has_content,error,debug_excerpt,processing_timestamp
+abhay Prescription (1).pdf,C:\Users\ak463\AppData\Local\Temp\tmp3k2eja06\abhay Prescription (1).pdf,.pdf,0.02,2025-11-13 11:02:25,2025-11-13 11:02:25,PyMuPDF + pdfplumber + OCR,False,,"--- Page 1 ---
+Eye Test Prescription
+Customer Name
+Abhay
+Eye Test Date
+Friday , 7 Nov 2025
+Store Address
+NKB TOWER NEAR GANGA KUNJ 
+APARTMENT VILL.BRAHMAWAL PAR-
+GANA DEHRADUN UTTRAKHAND.
+Single Vision Power
+Rx
+Spherical
+Cylindrical
+Axis
+Pupil Distance
+Add. Power
+Right Eye
+0.00
+0.00
+0.00
+32
+--
+Left Eye
+0.00
+-0.50
+5
+31
+--
+Contact Lens Power
+Rx
+Spherical
+Cylindrical
+Axis
+Pupil Distance
+Add. Power
+Right Eye
+0.00
+0.00
+0.00
+--
+--
+Left Eye
+0.00
+0.00
+0.00
+--
+--
+Your next eye test date
+May 7
+Thursday • 2026
+Note: This is a system-generated prescription.
+
+Eye Test Prescription
+Customer Name
+Abhay
+Eye Test Date
+Friday , 7 Nov 2025
+Store Address
+NKB TOWER NEAR GANGA KUNJ 
+APARTMENT VILL.BRAHMAWAL PAR-
+GANA DEHRADUN UTTRAKHAND.
+Single Vision Power
+Rx
+Spherical
+Cylindrical
+Axis
+Pupil Distance
+Add. Power
+Right Eye
+0.00
+0.00
+0.00
+32
+--
+Left Eye
+0.00
+-0.50
+5
+31
+--
+Contact Lens Power
+Rx
+Spherical
+Cylindrical
+Axis
+Pupil Distance
+Add. Power
+Right Eye
+0.00
+0.00
+0.00
+--
+--
+Left Eye
+0.00
+0.00
+0.00
+--
+--
+Your next eye test date
+May 7
+Thursday • 2026
+Note: This is a system-generated prescription.
+
+Eye Test Prescription Customer Name Abhay Eye Test Date Friday , 7 Nov 2025 Store Address NKB TOWER NEAR GANGA KUNJ APARTMENT VILL.BRAHMAWAL PAR- GANA DEHRADUN UTTRAKHAND. Single Vision Power Rx Spherical Cylindrical Axis Pupil Distance Add. Power Right Eye 0.00 0.00 0.00 32 -- Left Eye 0.00 -0.50 5 31 -- Contact Lens Power Rx Spherical Cylindrical Axis Pupil Distance Add. Power Right Eye 0.00 0.00 0.00 -- -- Left Eye 0.00 0.00 0.00 -- -- Your next eye test date May 7 Thursday • 2026 Note: This is a system-generated prescription.",1626,283,True,,,2025-11-13 11:02:28

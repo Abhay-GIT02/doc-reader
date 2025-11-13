@@ -1,0 +1,908 @@
+﻿filename,filepath,filetype,file_size_mb,created_date,modified_date,extraction_method,ocr_used,ocr_quality,content,content_length,word_count,has_content,error,debug_excerpt,processing_timestamp
+Adobe Scan 08-Nov-2025.pdf,C:\Users\ak463\AppData\Local\Temp\tmpkr52p1tc\Adobe Scan 08-Nov-2025.pdf,.pdf,2.86,2025-11-08 20:20:14,2025-11-08 20:20:14,PyMuPDF + pdfplumber + OCR,False,,"--- Page 1 ---
+Before You Read 
+Matilda Can 
+4 Do Magic! 
+A 
+Work in pairs. Each of you has to choose a magical power for 
+the other. Now, imagine that you really have the magical power 
+vour friend has chosen for you. Complete these sentences. 
+1. With my special power, I would 
+2. If my 
+(Write the name of someone close to you.) 
+saw my power, they would 
+Matilda Wormwoodis a bright, intelligent and gifted child, 
+but unfortunately, her parents would rather have her 
+watch television than read a book. Her teacher.. 
+Miss Honey recognises her brilliance and tries to help 
+Matilda learn more. But both her parents and the 
+headmistress, Miss Trunchbull, refuse to allow her to do so. 
+One day,when Miss Trunchbull visits the class and 
+finds a newt in her glass of water, she accuses Matilda 
+of playing a prank on her and threatens to expel her. 
+Suddenly, the glass falls over and the newt lands on 
+Miss Trunchbull, who is now angrier than ever. Everyone has 
+seen that Matilda has not nmoved from her seat. Then, how did 
+the glass fall? 
+Roald Dahl wasa 
+British fighter pilot. He 
+is famous for writing 
+stories, books and poems for 
+children. His stories often take 
+a humorous look at society 
+and feature brave children 
+who encounter different 
+kinds of adults. Some of his 
+famous works are Charlie and 
+the Chocolate Factory, James 
+and the Giant Peach and The 
+Witches. 
+1 Matilda did not join the rush to get out of the classroom. 
+After the other children had all disappeared, she remained 
+at her desk, quiet and thoughtful. She knew she had to tell 
+somebody about what happened with the glass. She couldn't 
+possibly keep a gigantic secret like that bottled up inside 
+her. What she needed was just one person, one wise and 
+sympathetic grown-up who could help her to understand the 
+meaning of this extraordinary happening. 
+-Activity 1 
+Vgifted: having great 
+ability in a particular 
+subject or activity 
+l: SEL,  Life Skills, Digital 
+"" newt:a small| 
+animal-with a long, 
+thin body, a tail and 
+short legs-that lives 
+both on land and in 
+water 
+1tantic: extremely 
+large 
+2 Neither her mother nor her father would be of any use for 
+they would not believe her, nor realise what an astounding Astounding: very 
+event had taken place in the classroomn that afternoon. 
+"" bottled up: worrying 
+her while she kept 
+quiet about it 
+surprising and 
+impressive 
+Whom would you trust with an important secret? Why? Do you think you (can) have the same qualities 
+So that others can trust you! 
+35
+
+Before You Read
+Matilda Can 
+4 Do Magic! 
+A
+Work in pairs. Each of you has to choose a magical power for 
+the other. Now, imagine that you really have the magical power 
+vour friend has chosen for you. Complete these sentences. 
+1. With my special power, I would 
+2. If my 
+(Write the name of someone close to you.) 
+saw my power, they would
+Matilda Wormwoodis a bright, intelligent and gifted child, 
+but unfortunately, her parents would rather have her 
+watch television than read a book. Her teacher.. 
+Miss Honey recognises her brilliance and tries to help 
+Matilda learn more. But both her parents and the 
+headmistress, Miss Trunchbull, refuse to allow her to do so.
+One day,when Miss Trunchbull visits the class and 
+finds a newt in her glass of water, she accuses Matilda
+of playing a prank on her and threatens to expel her. 
+Suddenly, the glass falls over and the newt lands on 
+Miss Trunchbull, who is now angrier than ever. Everyone has 
+seen that Matilda has not nmoved from her seat. Then, how did 
+the glass fall?
+Roald Dahl wasa 
+British fighter pilot. He 
+is famous for writing 
+stories, books and poems for 
+children. His stories often take 
+a humorous look at society 
+and feature brave children
+who encounter different 
+kinds of adults. Some of his 
+famous works are Charlie and 
+the Chocolate Factory, James 
+and the Giant Peach and The 
+Witches.
+1 Matilda did not join the rush to get out of the classroom. 
+After the other children had all disappeared, she remained 
+at her desk, quiet and thoughtful. She knew she had to tell 
+somebody about what happened with the glass. She couldn't 
+possibly keep a gigantic secret like that bottled up inside 
+her. What she needed was just one person, one wise and 
+sympathetic grown-up who could help her to understand the 
+meaning of this extraordinary happening.
+-Activity 1
+Vgifted: having great 
+ability in a particular 
+subject or activity
+l: SEL,  Life Skills, Digital
+"" newt:a small| 
+animal-with a long, 
+thin body, a tail and 
+short legs-that lives 
+both on land and in 
+water 
+1tantic: extremely 
+large
+2 Neither her mother nor her father would be of any use for 
+they would not believe her, nor realise what an astounding Astounding: very 
+event had taken place in the classroomn that afternoon.
+"" bottled up: worrying 
+her while she kept 
+quiet about it
+surprising and 
+impressive
+Whom would you trust with an important secret? Why? Do you think you (can) have the same qualities 
+So that others can trust you!
+35
+
+Before You Read Matilda Can 4 Do Magic! A Work in pairs. Each of you has to choose a magical power for the other. Now, imagine that you really have the magical power vour friend has chosen for you. Complete these sentences. 1. With my special power, I would 2. If my (Write the name of someone close to you.) saw my power, they would Matilda Wormwoodis a bright, intelligent and gifted child, but unfortunately, her parents would rather have her watch television than read a book. Her teacher.. Miss Honey recognises her brilliance and tries to help Matilda learn more. But both her parents and the headmistress, Miss Trunchbull, refuse to allow her to do so. One day,when Miss Trunchbull visits the class and finds a newt in her glass of water, she accuses Matilda of playing a prank on her and threatens to expel her. Suddenly, the glass falls over and the newt lands on Miss Trunchbull, who is now angrier than ever. Everyone has seen that Matilda has not nmoved from her seat. Then, how did the glass fall? Roald Dahl wasa British fighter pilot. He is famous for writing stories, books and poems for children. His stories often take a humorous look at society and feature brave children who encounter different kinds of adults. Some of his famous works are Charlie and the Chocolate Factory, James and the Giant Peach and The Witches. 1 Matilda did not join the rush to get out of the classroom. After the other children had all disappeared, she remained at her desk, quiet and thoughtful. She knew she had to tell somebody about what happened with the glass. She couldn't possibly keep a gigantic secret like that bottled up inside her. What she needed was just one person, one wise and sympathetic grown-up who could help her to understand the meaning of this extraordinary happening. -Activity 1 Vgifted: having great ability in a particular subject or activity l: SEL,  Life Skills, Digital "" newt:a small| animal-with a long, thin body, a tail and short legs-that lives both on land and in water 1tantic: extremely large 2 Neither her mother nor her father would be of any use for they would not believe her, nor realise what an astounding Astounding: very event had taken place in the classroomn that afternoon. "" bottled up: worrying her while she kept quiet about it surprising and impressive Whom would you trust with an important secret? Why? Do you think you (can) have the same qualities So that others can trust you! 35 
+
+[Embedded Image 1 OCR]:
+Roald Dahl was.9 s
+- is famous for writing
+' storles, booksiand poenis for
+a humorous lookiatisoclety
+
+pefore You Read
+Work in pairs. Each of you has to choose a magical power for
+the other. Now, imagine that you really have the magical power
+your friend has chosen for you. Complete these sentences. the: ‘Chocolate: atory, Janes’
+1. With my special power, I WoUI coaisisiimunuumuereesieeeecceccoo the Glant Peach and The’...
+2. TE MY wn nnnniinne (Write the name of someone , close to you. | Witches,
+
+saw my power, they would.
+een . a
+Matilda Wormwood is a bright, intelligent and gifted child,
+but unfortunately, her parents would rather have her
+watch television than read a book. Her teacher, ,
+Miss Honey. recognises her brilliance and tries to help
+Matilda learn more. But both her parents and the
+headmistress, Miss Trunchbull, refuse to allow her to do so.
+
+One day, when Miss Trunchbull visits the class and
+finds a newt in her glass of water, she accuses Matilda
+of playing a prank on her and threatens to expel her.
+Suddenly, the glass falls over and the newt lands on
+Miss Trunchbull, who is now angrier than ever. Everyone has
+
+seen that Matilda has not moved from her seat. Then, how did Zi gifted: having great
+
+, | kinds of'adults. Some of his
+| famous: Works are Charlié. and:
+
+Coen aannnenscouucaeysananncananesavensvtseegstnedseVucdanenansansnnesavacecdeasevsuaasvataaniee
+
+) 7 ability.in a particular
+the glass fall: subject or, activity
+’ Matilda did not join the rush to get out of the classroom. *newt: a small
+After the other children had all disappeared, she remained animal—with a long, |
+
+.; thin body, a tail and
+-at her desk, quiet and thoughtful. She knew she had to tell short \ees-_that lives
+
+somebody about what happened with the glass. She couldn’t —_—both on land and in ,
+possibly keep a gigantic secret like that bottled up inside Water . |
+her. What she needed was just one person, one wise and \ Pefeantic: extremely |
+sympathetic gr ¢ grown-up who could help her to understand the ‘ange |
+
+meaning of this extraordinary happening. ‘potted helen
+
+quiet about it
+
+? Neither her mother nor her father would be of any'use for
+
+they would not believe her, nor realise what an astounding \ zatounding: ery
+event had taken place in the classroom that.afternoon. impressive |
+
+PPETICESTEEETECETE CUTER TTT COMO O Oe MRC H Osea aa D ee ene eaterueEEeneyuees
+
+Whom w would you trust’with an important secret? Why? Do you think you (can) have the same qualities
+So that others can trust you?
+
+oer wives |
+(ie SEL — Life Skills, Digital fe 85) |
+
+Va
+
+--- Page 2 ---
+W 
+41 Miss Honey's mouth dropped open and her eyes stretchel s4) wide y9 n4 
+see the whites all round. She didn't say a word. She couldn' The shok 
+the miracle performed had struck her dumb. She gaped at the lass, JenH 
+well away from it now as though it may be a dangerous thing 
+hen sloly 
+she lifted her head and looked at Matilda. She saw the ehild whiite in the fa, 
+as white as paper, trembling all over, the eyes glszed, stariny, straight alead 
+and seeing nothing. The whole face was lransfigured, the eyes 
+d ig, 
+and she was sitting there speechless. Miss Honey wited, trenlbling a itler hrsf 
+and watching the child as she slowly stirred, And then suddenly, rliok went 
+Matilda's face into a look of almost angelie caln, ""'m all right,"" she sad 
+and smiled. ""Im quite all right, Miss Honey, so don't be alarmed"" 
+42 ""You seemed so far away,"" Miss Honey whispered, awestruck, 
+""Oh, I was. I was flying past the stars on silver wings,"" 
+Matilda said. ""It was wonderful."" 
+44 Miss Honey was still gazing at the child in absolute wonderment. 
+4s ""It went much quicker this time,"" Matilda said quietly. 
+46 ""It's not possible!"" Miss Honey was gasping. ""I don't believe it! 
+I simply don't believe it!"" She closed her eyes and kept them 
+closed for quite a while, and when she opened them again it 
+seemed as though she had gathered herself together, ""Would 
+you like to come back and have tea at my cottage?"" she asked. 
+47 ""Oh, I'd love to,"" Matilda said. 
+What I like In this text 
+in her epes 
+Vuanstigured 
+changed in a heatt 
+Activity 2 
+work in pairs. Show Miss Honey and Matilda's expressions, as described in para 4 I, 
+ZiC: Collaboration: MI: Bodily-Kinaesthetic 
+Way 
+48 ""Good. Collect your things and Ill meet you outside in a couple of ninutes. 
+9 ""You won't tell anyone about this... this thing that I did, will you, Miss Honey?"" 
+s0 ""I wouldn't dream of it,"" Miss Honey said. 
+Teelings f adrnatu 
+and respert 
+Dhad gathered herself 
+together had hecaE 
+calm and regained het 
+self control 
+An extract from Matilda 
+39
+
+W
+41 Miss Honey's mouth dropped open and her eyes stretchel s4) wide y9 n4 
+see the whites all round. She didn't say a word. She couldn' The shok 
+the miracle performed had struck her dumb. She gaped at the lass, JenH 
+well away from it now as though it may be a dangerous thing 
+hen sloly 
+she lifted her head and looked at Matilda. She saw the ehild whiite in the fa, 
+as white as paper, trembling all over, the eyes glszed, stariny, straight alead 
+and seeing nothing. The whole face was lransfigured, the eyes 
+d ig, 
+and she was sitting there speechless. Miss Honey wited, trenlbling a itler hrsf 
+and watching the child as she slowly stirred, And then suddenly, rliok went 
+Matilda's face into a look of almost angelie caln, ""'m all right,"" she sad 
+and smiled. ""Im quite all right, Miss Honey, so don't be alarmed"" 
+42 ""You seemed so far away,"" Miss Honey whispered, awestruck, 
+""Oh, I was. I was flying past the stars on silver wings,"" 
+Matilda said. ""It was wonderful.""
+44 Miss Honey was still gazing at the child in absolute wonderment.
+4s ""It went much quicker this time,"" Matilda said quietly.
+46 ""It's not possible!"" Miss Honey was gasping. ""I don't believe it! 
+I simply don't believe it!"" She closed her eyes and kept them 
+closed for quite a while, and when she opened them again it 
+seemed as though she had gathered herself together, ""Would 
+you like to come back and have tea at my cottage?"" she asked.
+47 ""Oh, I'd love to,"" Matilda said.
+What I like In this text
+in her epes 
+Vuanstigured 
+changed in a heatt
+Activity 2 
+work in pairs. Show Miss Honey and Matilda's expressions, as described in para 4 I,
+ZiC: Collaboration: MI: Bodily-Kinaesthetic
+Way
+48 ""Good. Collect your things and Ill meet you outside in a couple of ninutes. 
+9 ""You won't tell anyone about this... this thing that I did, will you, Miss Honey?""
+s0 ""I wouldn't dream of it,"" Miss Honey said.
+Teelings f adrnatu 
+and respert
+Dhad gathered herself 
+together had hecaE 
+calm and regained het 
+self control
+An extract from Matilda
+39
+
+W 41 Miss Honey's mouth dropped open and her eyes stretchel s4) wide y9 n4 see the whites all round. She didn't say a word. She couldn' The shok the miracle performed had struck her dumb. She gaped at the lass, JenH well away from it now as though it may be a dangerous thing hen sloly she lifted her head and looked at Matilda. She saw the ehild whiite in the fa, as white as paper, trembling all over, the eyes glszed, stariny, straight alead and seeing nothing. The whole face was lransfigured, the eyes d ig, and she was sitting there speechless. Miss Honey wited, trenlbling a itler hrsf and watching the child as she slowly stirred, And then suddenly, rliok went Matilda's face into a look of almost angelie caln, ""'m all right,"" she sad and smiled. ""Im quite all right, Miss Honey, so don't be alarmed"" 42 ""You seemed so far away,"" Miss Honey whispered, awestruck, ""Oh, I was. I was flying past the stars on silver wings,"" Matilda said. ""It was wonderful."" 44 Miss Honey was still gazing at the child in absolute wonderment. 4s ""It went much quicker this time,"" Matilda said quietly. 46 ""It's not possible!"" Miss Honey was gasping. ""I don't believe it! I simply don't believe it!"" She closed her eyes and kept them closed for quite a while, and when she opened them again it seemed as though she had gathered herself together, ""Would you like to come back and have tea at my cottage?"" she asked. 47 ""Oh, I'd love to,"" Matilda said. What I like In this text in her epes Vuanstigured changed in a heatt Activity 2 work in pairs. Show Miss Honey and Matilda's expressions, as described in para 4 I, ZiC: Collaboration: MI: Bodily-Kinaesthetic Way 48 ""Good. Collect your things and Ill meet you outside in a couple of ninutes. 9 ""You won't tell anyone about this... this thing that I did, will you, Miss Honey?"" s0 ""I wouldn't dream of it,"" Miss Honey said. Teelings f adrnatu and respert Dhad gathered herself together had hecaE calm and regained het self control An extract from Matilda 39 
+
+[Embedded Image 1 OCR]:
+"" wae Honey S mouth dropped open and her eyes-stretehed sn wide you euld
+see viracle tes all round, She didn’t say a word. She couldn't,'the sheds uf evens
+the mirac e Pel formed had struck her dumb, She gaped at the wild, Jen nine , |
+well ifted | rom if now as though it may he a dangerous thing. thai slowhy :
+she te her head and looked at Matilda, She aaw the ehild white ip the flee,
+et me as vein trembling all over, the eyes glazed, suring slrnight ahend
+snd she was, sittin when” whole face was Lransfigurad, the ayes round and bright,
+ond wat ching the child afta Honey watted, trembling » little herself
+Matilda’s face into a look at slowly stirred, And then suddenly, click went
+
+almost angelic calm. “I'm all right,” sha said
+--¢ “Tr _ ; . hE Ek wEREEEDS AOREL Uf ped ty GEDDY EVEL Tee:
+and smiled. “I’m quite all right, Miss Honey, so don’t be alarmed,”
+
+# “You seemed so far away,” Miss Honey whispered, awestruck, — /éaped sarad
+F; ox , 7 surprige, WKS Hay
+é ‘Oh, I was. I was flying past the stars on silver wings,” mouth apan
+Matilda said. “Tt was wonderful.” . Vp ayes gladeds wml a
+rear, Saraviay len
+
+« Miss Honey was still gazing at the child in absolute wonderment, in her evs
+«“ cana tle cet cd. os oa. sa ° A vanstigureds
+45 “Tt went much quicker this time,” Matilda said quietly, “anad in ot aulh
+| 46 “It’s not possible!” Miss Honey was gasping, “I don’t believe tt!
+: I simply don’t believe it!” She closed her eyes and kept them vento siimatan
+closed for quite a while, and when she opened'them again it —andraspacs.
+
+had gathered herself
+togethar: had bacome
+cm w. yee a calm and regained her
+47 “Oh, I'd love:to,” Matilda said. salf-control
+
+seemed as though she had gathered herself together. “Would 4
+you like to come back and have tea at my cottage?” she asked, /\
+
+IDarerpastsyen wee +
+
+at aE ES EN Se eR EN Te
+
+48 “Good. Collect your things and I’ll meet you outside in a couple of minutes,”
+
+“7 “You won’t tell anyone about this... this thing that 1 did, will you, Misa H oney?”
+
+5° “I wouldn’t dream of it,” Miss Honey said.
+
+ee PoE ee
+
+An extraet from Matilda
+
+Work in pairs. Show Miss.Honey and Matilda’s expressions, as daseribad In para 41,
+
+AC: Collaboration; MI: Bodily—Hinaesthetic
+
+we
+
+--- Page 3 ---
+Wy de 
+itensy is 'nting 
+Iy dl thon Co abead and tip it over. 
+*» Miss Honey moved the now-empty glass to the middle of 
+Ww tabe ""Should i put water in it?"" she asked. smiling a itl 
+* 
+ay take boe 
+e. 
+don'bink in it mattes,"" 
+Take all the ine you wanl"" Miss Hloney said. ""Tm in no hurry."" 
+5, Why has 
+ihe writer 
+written such a 
+Iong sentence 
+to describe 
+how Matilda 
+Pertormed the 
+magic? (aana 40) 
+Matilda said. 
+her elowa 
+the desk and eupped Iher face in her hands, and this time she 
+Mailta,siting in the secohd row, about ten feet away from Miss Honey, put 
+Have the order vigbt i he beginning, ""Tip gluss, tip!"" she ordered, but her 
+ihtwve and ahe 
+ade no hound. She simply shouted the words inside he 
+head Ant ow sle concentvated the whole of her mind and her brain and her 
+21 
+Cancal Thunkin, 
+will up ino ber eyes, and once again but much more quickly than before shot 
+the clectrieily gatbering and the power was beginning to surge, and the hot 
+was comig into the eyeballs, and then the millions of tiny invisible arms wit 
+""surge: move 
+forward suddenly 
+powerfully 
+handa o them were ahooting out towards the glass, and without making anv:
+nd at all, slhe kept on shouting inside her head for the glass to go over 
+She saw it wobble, then it tilted, then it toppled right over and 
+fell with a tinkle on to the table-top, twelve inches from Miss 
+Honey's folded arms) 
+4 
+./wobble: move 
+unsteadily frorm sine
+ABCDE FG 
+HI JKLMN 
+OPQRST 
+VWXYZI 
+to side
+
+Wy de
+itensy is 'nting
+Iy dl thon Co abead and tip it over.
+*» Miss Honey moved the now-empty glass to the middle of 
+Ww tabe ""Should i put water in it?"" she asked. smiling a itl
+* 
+ay take boe 
+e.
+don'bink in it mattes,""
+Take all the ine you wanl"" Miss Hloney said. ""Tm in no hurry.""
+5, Why has 
+ihe writer 
+written such a 
+Iong sentence 
+to describe 
+how Matilda 
+Pertormed the 
+magic? (aana 40)
+Matilda said.
+her elowa 
+the desk and eupped Iher face in her hands, and this time she 
+Mailta,siting in the secohd row, about ten feet away from Miss Honey, put
+Have the order vigbt i he beginning, ""Tip gluss, tip!"" she ordered, but her 
+ihtwve and ahe 
+ade no hound. She simply shouted the words inside he 
+head Ant ow sle concentvated the whole of her mind and her brain and her
+21 
+Cancal Thunkin,
+will up ino ber eyes, and once again but much more quickly than before shot 
+the clectrieily gatbering and the power was beginning to surge, and the hot 
+was comig into the eyeballs, and then the millions of tiny invisible arms wit
+""surge: move 
+forward suddenly 
+powerfully
+handa o them were ahooting out towards the glass, and without making anv:
+nd at all, slhe kept on shouting inside her head for the glass to go over 
+She saw it wobble, then it tilted, then it toppled right over and 
+fell with a tinkle on to the table-top, twelve inches from Miss 
+Honey's folded arms)
+4
+./wobble: move 
+unsteadily frorm sine
+ABCDE FG 
+HI JKLMN 
+OPQRST 
+VWXYZI
+to side
+
+Wy de itensy is 'nting Iy dl thon Co abead and tip it over. *» Miss Honey moved the now-empty glass to the middle of Ww tabe ""Should i put water in it?"" she asked. smiling a itl * ay take boe e. don'bink in it mattes,"" Take all the ine you wanl"" Miss Hloney said. ""Tm in no hurry."" 5, Why has ihe writer written such a Iong sentence to describe how Matilda Pertormed the magic? (aana 40) Matilda said. her elowa the desk and eupped Iher face in her hands, and this time she Mailta,siting in the secohd row, about ten feet away from Miss Honey, put Have the order vigbt i he beginning, ""Tip gluss, tip!"" she ordered, but her ihtwve and ahe ade no hound. She simply shouted the words inside he head Ant ow sle concentvated the whole of her mind and her brain and her 21 Cancal Thunkin, will up ino ber eyes, and once again but much more quickly than before shot the clectrieily gatbering and the power was beginning to surge, and the hot was comig into the eyeballs, and then the millions of tiny invisible arms wit ""surge: move forward suddenly powerfully handa o them were ahooting out towards the glass, and without making anv: nd at all, slhe kept on shouting inside her head for the glass to go over She saw it wobble, then it tilted, then it toppled right over and fell with a tinkle on to the table-top, twelve inches from Miss Honey's folded arms) 4 ./wobble: move unsteadily frorm sine ABCDE FG HI JKLMN OPQRST VWXYZI to side 
+
+[Embedded Image 1 OCR]:
+w-empty glass to the migg,
+
+se Mis Honey moved thn rer in it? she asked, Smiling a iu
+at ‘a “ble mahould | put water 1D ; “Ute,
+; : B . aa ay A sal * 2 ane
+MD Fawr aan ty thins It matters,” Matilda fore Moye
+eo Vapy well, Hien, Go ahead and bp il ever ay
+py WET Ts Wobhle; MOVe
+4 n UNSteadity, ¢.
+""TH aay tale aoe Ti. “Sicily F
+
+é , + 2 : j Cora
+Honey said. “I’m inno burry.” Side""
+1 akant ten feet away from Miss Hone,
+
+sv Matilda, sitting In the aecond row, about ten feet away Ney
+
+| wed har face in her hands, and this time ¢
+er alhawe on (he desk and eupped her face in her hancss, IMe she
+
+give the order right in the beg! noing, “Tip g lass, Le iegnaiiae but hey ly
+didn't move and she made no sound, She simply shouted the words inside he
+head. And now she concentrated the whole of her mind and. her brain and he,
+will up into her eyes, and once again but much more quickly than. before she fi
+ihe aleetrielly walhering and the power was beginning to surge, and the hot
+waa voring into the eyeballs, and then the millions of tiny invisible arms wit
+hands on them were shooting out towards the glass, and without makin
+sound at all, she kept on shouting inside her head for the glass to 20 ov
+
+She saw 1 wobble, then it tilted, then it toppled right over and
+‘ell with a Hinkle on to the table-top, twelve inches from Miss
+
+& ""whe ull the Hine you want” Miss
+
+§ any
+er,
+
+ale Crltleal Thinking
+
+--- Page 4 ---
+19 *Ah, but it was me, Miss Honey,"" Matilda sajd. ""That's exactly what I want to 
+talk to you about."" 
+20 Miss Honey paused and looked carefully at the child. ""I don't think I quite 
+follow you,"" she said. 
+41 got so angry at being accused of something I hadn't done that I made it 
+happen. 
+2 ""You made what happen, Matilda?"" 
+2 4I made the glass tip over."" 
+4 ""I still don't quite understand what you mean,"" Miss Honey said gently. 
+25 ""I did it with my eyes,"" Matilda said. ""I was staring at it and wishing it to tip 
+and then my eyes went all hot and funny and some sort of power came out of 
+them and the glass just toppled over."" 
+2. Why is there 
+no dialogue in 
+para 26? 
+31 
+27 ""I am still not following you,"" Miss Honey said. Do you mean you actually 
+willed the glass to tip over? 
+28 ""Yes,"" Matilda said. ""With my eyes. 
+3. Why does 
+Miss Honey 
+repeat her 
+26 Miss Honey continued to look steadily at Matilda through her 
+steel-rimmed spectacles and Matilda looked back at her just 
+as steadily. 
+question to 
+Matilda? (paras 
+20, 24, 27, 29) 
+29 Miss Honey was silent for a moment. She did not think Matilda 
+meant to lie. It was more likely that she was simply allowing 
+her vivid imagination to run away with her. ""You mean you 
+were sitting where you are now and you told the glass to topple 
+Over and it did?"" 
+30""Something like that, Miss Honey, yes. 
+""f you did that, then it is just about the greatest miracle 
+a person has performed in a long tim!"" 
+2 ""I did it, Miss Honey. 
+*Itis extraordinary,' thought Miss Honey, 'how often small 
+children have flights of fancy like this.'She decided to put 
+n end to it as gently as possible. ""Could you do it again?"" 
+she asked, kindly. 
+Idon't know,"" Matilda said, ""but I think I might be able to."" 
+21C: Critical Thinking 
+toppled: fell over 
+wled: made 
+something happen 
+with the power of her 
+thoughts 
+Avivid imagination: 
+lively, active 
+imagination 
+""flights of fancy: very 
+imaginative ideas that 
+may not be practical 
+37
+
+19 *Ah, but it was me, Miss Honey,"" Matilda sajd. ""That's exactly what I want to 
+talk to you about.""
+20 Miss Honey paused and looked carefully at the child. ""I don't think I quite 
+follow you,"" she said.
+41 got so angry at being accused of something I hadn't done that I made it 
+happen.
+2 ""You made what happen, Matilda?"" 
+2 4I made the glass tip over.""
+4 ""I still don't quite understand what you mean,"" Miss Honey said gently.
+25 ""I did it with my eyes,"" Matilda said. ""I was staring at it and wishing it to tip 
+and then my eyes went all hot and funny and some sort of power came out of 
+them and the glass just toppled over.""
+2. Why is there 
+no dialogue in
+para 26?
+31
+27 ""I am still not following you,"" Miss Honey said. Do you mean you actually 
+willed the glass to tip over?
+28 ""Yes,"" Matilda said. ""With my eyes.
+3. Why does 
+Miss Honey 
+repeat her
+26 Miss Honey continued to look steadily at Matilda through her 
+steel-rimmed spectacles and Matilda looked back at her just 
+as steadily.
+question to 
+Matilda? (paras 
+20, 24, 27, 29)
+29 Miss Honey was silent for a moment. She did not think Matilda 
+meant to lie. It was more likely that she was simply allowing 
+her vivid imagination to run away with her. ""You mean you
+were sitting where you are now and you told the glass to topple
+Over and it did?""
+30""Something like that, Miss Honey, yes.
+""f you did that, then it is just about the greatest miracle
+a person has performed in a long tim!""
+2 ""I did it, Miss Honey.
+*Itis extraordinary,' thought Miss Honey, 'how often small
+children have flights of fancy like this.'She decided to put
+n end to it as gently as possible. ""Could you do it again?""
+she asked, kindly.
+Idon't know,"" Matilda said, ""but I think I might be able to.""
+21C: Critical Thinking
+toppled: fell over
+wled: made 
+something happen 
+with the power of her 
+thoughts
+Avivid imagination: 
+lively, active 
+imagination
+""flights of fancy: very 
+imaginative ideas that 
+may not be practical
+37
+
+19 *Ah, but it was me, Miss Honey,"" Matilda sajd. ""That's exactly what I want to talk to you about."" 20 Miss Honey paused and looked carefully at the child. ""I don't think I quite follow you,"" she said. 41 got so angry at being accused of something I hadn't done that I made it happen. 2 ""You made what happen, Matilda?"" 2 4I made the glass tip over."" 4 ""I still don't quite understand what you mean,"" Miss Honey said gently. 25 ""I did it with my eyes,"" Matilda said. ""I was staring at it and wishing it to tip and then my eyes went all hot and funny and some sort of power came out of them and the glass just toppled over."" 2. Why is there no dialogue in para 26? 31 27 ""I am still not following you,"" Miss Honey said. Do you mean you actually willed the glass to tip over? 28 ""Yes,"" Matilda said. ""With my eyes. 3. Why does Miss Honey repeat her 26 Miss Honey continued to look steadily at Matilda through her steel-rimmed spectacles and Matilda looked back at her just as steadily. question to Matilda? (paras 20, 24, 27, 29) 29 Miss Honey was silent for a moment. She did not think Matilda meant to lie. It was more likely that she was simply allowing her vivid imagination to run away with her. ""You mean you were sitting where you are now and you told the glass to topple Over and it did?"" 30""Something like that, Miss Honey, yes. ""f you did that, then it is just about the greatest miracle a person has performed in a long tim !"" 2 ""I did it, Miss Honey. *Itis extraordinary,' thought Miss Honey, 'how often small children have flights of fancy like this.'She decided to put n end to it as gently as possible. ""Could you do it again?"" she asked, kindly. Idon't know,"" Matilda said, ""but I think I might be able to."" 21C: Critical Thinking toppled: fell over wled: made something happen with the power of her thoughts Avivid imagination: lively, active imagination ""flights of fancy: very imaginative ideas that may not be practical 37 
+
+[Embedded Image 1 OCR]:
+a
+
+“ab but ue me Miss Honey,” Matilda said. “That’s exactly what I want to
+talk to you about.
+
+follow you, she said.
+
+a “I got so angry at being accused of something I hadn’t done that I made it
+happen.
+
+» “You made what happen, Matilda?”
+
+»3 “[ made the glass tip over.”
+
+24 “{ still don’t quite understand what you mean,” Miss Honey said gently.
+
+as “[ did it with my eyes,” Matilda said. “I was staring at it and wishing it to tip
+
+and then my eyes went all hot and funny and some sort of power came out of
+them and the glass just toppled over.”
+
+26 Miss Honey continued to look steadily at Matilda through her
+steel-rimmed spectacles and Matilda looked back at her just
+
+as steadily.
+
+2 “Tam still not following you,” Miss Honey said. “Do.you mean you actually
+willed the glass.to tip over?” .
+
+2 “Yes,” Matilda said. “With my eyes.”
+29 Miss Honey was silent fora moment. She did not think Matilda
+meant to lie. It was more likely that she was simply allowing
+
+her vivid imagination to run away with her. “You mean you
+were sitting where you are now and you told the glass to topple
+
+2 : over and it did?”
+% “Something like that, Miss Honey, yes.”
+“If you did that, then it is just about the greatest miracle °oppled: fel ove
+a person has performed in a long time!” exiled: made
+. ° ~ something happen
+Tay aes os with the power of her
+I did it, Miss Honey. thoughts
+8 ‘Ttis extraordinary, thought Miss Honey, ‘how often small | vivid imagination:
+like this.’ She decided toput ~_ lively,active
+imagination
+
+children have flights of fancy 1
+an end to it as gently as possible.
+she asked, kindly.
+
+* “T don’t know,” Matilda said, “but J think I might be able to.”
+
+“Could you do it again?”
+* flights of fancy: very
+
+imaginative ideas that
+may not be practical
+
+re
+21C; Critical Thinking
+
+--- Page 5 ---
+At that 
+was Miss Honey. 
+moment, Matilda decided that the one person she would like 
+3 Matilda and Miss Honey were now the only two lett in the classroom 
+Miss 
+Hon 
+had seated herself at her table and was looking through some e papers. She 
+up and said, ""Well, Matilda, aren't you going outside with the others 
+* Matilda said, ""Please mav I talk to you for a moment?"" 
+hay. What's troubling you?"" 
+s ""Ofcourse, you may. 
+1. How do 
+we know that 
+Matilda herself 
+does not fully 
+understand what 
+has happened? 
+(paras 1-6) 
+And, 
+viW, ere was Matlda sttung in the classroom, looking particularl 
+, and asking if she could have a private talk. Miss Honey had never sear 
+her looking so wide-eyed and peculiar before. 
+""Something very peculiar happened to me, Miss Honey."" 
+y Miss Honey became instantly alert. Ever since the two 
+disastrous meetings she had had recently about Matilda 
+the first with the Headmistress and the second with Mr 
+and Mrs Wormwood, Miss Honey had been thinking ja great 
+deal about this child and wondering how she could help her 
+s ""Yes. Matilda,"" she said. ""Tell me what has happened to you that is sO peculiar.
+to conide 
+9 ""Miss Trunchbull isn't going to expel me, is she?"" Matilda asked. ""Because it 
+wasn't me who put that creature in the water. I promise you it wasn't."" 
+10 ""I know it wasn't,"" Miss Honey said. 
+1 Am I going to be expelled?"" 
+12 ""I think not,"" Miss Honey said. ""The Headmistress simply 
+got a little over-excited, that's all."" 
+13 ""Good,"" Matilda said. ""But that isn't what I want to talk 
+to you about,"" 
+14 ""What do you want to talk to me about, Matilda?"" 
+16 ""I did indeed."" 
+36 
+17 ""Well, Miss Honey, I didn't touch it. I never went near it."" 
+"" confide in: tell 
+Someone she truste 
+(here, Miss Honey) 
+a secret 
+peculiar: strange 
+and unusual 
+15 ""I want to talk to you about the glass of water with the creature in it,"" 
+Matilda said. ""You saw it spilling all over Miss Trunchbull, didn't you? 
+Sdisastrous: extrene 
+bad or unsuccesstul 
+1yexalted: very 
+important 
+18 ""I know you didn't,"" Miss Honey said. ""You heard me telling the Headmistre 
+that it couldn't possibly have been you.""
+
+At that 
+was Miss Honey.
+moment, Matilda decided that the one person she would like
+3 Matilda and Miss Honey were now the only two lett in the classroom 
+Miss 
+Hon
+had seated herself at her table and was looking through some e papers. She
+up and said, ""Well, Matilda, aren't you going outside with the others
+* Matilda said, ""Please mav I talk to you for a moment?""
+hay. What's troubling you?"" 
+s ""Ofcourse, you may.
+1. How do 
+we know that 
+Matilda herself 
+does not fully 
+understand what 
+has happened? 
+(paras 1-6)
+And, 
+viW, ere was Matlda sttung in the classroom, looking particularl 
+, and asking if she could have a private talk. Miss Honey had never sear 
+her looking so wide-eyed and peculiar before.
+""Something very peculiar happened to me, Miss Honey.""
+y Miss Honey became instantly alert. Ever since the two 
+disastrous meetings she had had recently about Matilda 
+the first with the Headmistress and the second with Mr 
+and Mrs Wormwood, Miss Honey had been thinking ja great 
+deal about this child and wondering how she could help her
+s ""Yes. Matilda,"" she said. ""Tell me what has happened to you that is sO peculiar.
+to conide
+9 ""Miss Trunchbull isn't going to expel me, is she?"" Matilda asked. ""Because it 
+wasn't me who put that creature in the water. I promise you it wasn't.""
+10 ""I know it wasn't,"" Miss Honey said. 
+1 Am I going to be expelled?""
+12 ""I think not,"" Miss Honey said. ""The Headmistress simply 
+got a little over-excited, that's all.""
+13 ""Good,"" Matilda said. ""But that isn't what I want to talk 
+to you about,""
+14 ""What do you want to talk to me about, Matilda?""
+16 ""I did indeed.""
+36
+17 ""Well, Miss Honey, I didn't touch it. I never went near it.""
+"" confide in: tell 
+Someone she truste 
+(here, Miss Honey)
+a secret
+peculiar: strange 
+and unusual
+15 ""I want to talk to you about the glass of water with the creature in it,"" 
+Matilda said. ""You saw it spilling all over Miss Trunchbull, didn't you?
+Sdisastrous: extrene 
+bad or unsuccesstul
+1yexalted: very 
+important
+18 ""I know you didn't,"" Miss Honey said. ""You heard me telling the Headmistre 
+that it couldn't possibly have been you.""
+
+At that was Miss Honey. moment, Matilda decided that the one person she would like 3 Matilda and Miss Honey were now the only two lett in the classroom Miss Hon had seated herself at her table and was looking through some e papers. She up and said, ""Well, Matilda, aren't you going outside with the others * Matilda said, ""Please mav I talk to you for a moment?"" hay. What's troubling you?"" s ""Ofcourse, you may. 1. How do we know that Matilda herself does not fully understand what has happened? (paras 1-6) And, viW, ere was Matlda sttung in the classroom, looking particularl , and asking if she could have a private talk. Miss Honey had never sear her looking so wide-eyed and peculiar before. ""Something very peculiar happened to me, Miss Honey."" y Miss Honey became instantly alert. Ever since the two disastrous meetings she had had recently about Matilda the first with the Headmistress and the second with Mr and Mrs Wormwood, Miss Honey had been thinking ja great deal about this child and wondering how she could help her s ""Yes. Matilda,"" she said. ""Tell me what has happened to you that is sO peculiar. to conide 9 ""Miss Trunchbull isn't going to expel me, is she?"" Matilda asked. ""Because it wasn't me who put that creature in the water. I promise you it wasn't."" 10 ""I know it wasn't,"" Miss Honey said. 1 Am I going to be expelled?"" 12 ""I think not,"" Miss Honey said. ""The Headmistress simply got a little over-excited, that's all."" 13 ""Good,"" Matilda said. ""But that isn't what I want to talk to you about,"" 14 ""What do you want to talk to me about, Matilda?"" 16 ""I did indeed."" 36 17 ""Well, Miss Honey, I didn't touch it. I never went near it."" "" confide in: tell Someone she truste (here, Miss Honey) a secret peculiar: strange and unusual 15 ""I want to talk to you about the glass of water with the creature in it,"" Matilda said. ""You saw it spilling all over Miss Trunchbull, didn't you? Sdisastrous: extrene bad or unsuccesstul 1yexalted: very important 18 ""I know you didn't,"" Miss Honey said. ""You heard me telling the Headmistre that it couldn't possibly have been you."" 
+
+[Embedded Image 1 OCR]:
+. ‘son she would like tg o,.
+At tl + Matilda decided that the one pers aa
+t that moment,.
+
+was Miss'Honey.
+
+3 Matilda and Miss Honey we
+a had seated herself at her tabl
+
+up and said, “Well, Matilda, aren t “
+k to you fora moment?”
+
+she only two left in the classroom. Mjc«
+the only two left in’ a ig
+fe and was looking through some papers, Shey.
+
+you going outside with the others? Oke
+
++ Matilda said, “Please may I tal
+
+5 “Ofcourse, you may. What's t oubling yo
+
+6 “Something very peculiar happened to me, Miss Honey,”
+
+DMI ey became instantly alert. Ever since the two
+
+7 MS ne s she had had recently about Matilda,
+the first with the Headmistress and the secon | with Mr
+and Mrs Worinwood, Miss Honey had been thinking a great
+deal about this child and wondering how she could help hey
+
+And.now, here was Matilda sitting in the classroom, looking particularly
+axa éd, and asking if she could have a private talk. Miss Honey had never Seer
+“her looking so wide-eyed and peculiar before.
+
+8 “Yes, Matilda,” she said. “Tell me what has happened to you that is so peculiar
+
+° “Miss Trunchbull isn’t going to expel me, is she?” Matilda asked. “Because it
+wasn't me who put that creature in the water. I promise you it wasn’t.”
+
+0 “T know it wasn’t,” Miss Honey said. ° confide in: tel
+
+someone she truste
+"" “Am I going to be expelled?” (here, Miss Honey)
+a secret
+2 “T think not,” Mi ss H oney sai d. “The Headmistress simply iA peculiar: strange
+got a little over-excited, that’s all.” . ~~ and unusual
+Ory. ” Vy. . « . 5 . ; i “extreme
+* “Good,” Matilda said. “But that isn’t what I want to talk A asso
+to you about.” ; A ed yr
+* “What do you want to talk to me about, Matilda?” important
+
+“T want to talk to you about the glass of water with the creature in it,”
+Matilda said. “You saw it spilling all over Miss Trunchbull, didn’t you?”
+
+6 “T did indeed.”
+
+"" “Well, Miss Honey, I didn’t touch it. I never went near it.”
+
+® “Tknow you didn’t,” Miss Honey said. “You heard me telling the Headmistre*
+that it couldn’t possibly have been you.”",40396,7336,True,,"--- Page 1 ---
+Before You Read 
+Matilda Can 
+4 Do Magic! 
+A 
+Work in pairs. Each of you has to choose a magical power for 
+the other. Now, imagine that you really have the magical power 
+vour friend has chosen for you. Complete these sentences. 
+1. With my special power, I would 
+2. If my 
+(Write the name of someone close to you.) 
+saw my power, they would 
+Matilda Wormwoodis a bright, intelligent and gifted child, 
+but unfortunately, her parents would rather have her 
+watch television than read a book. Her teacher.. 
+Miss Honey recognises her brilliance and tries to help 
+Matilda learn more. But both her parents and the 
+headmistress, Miss Trunchbull, refuse to allow her to do so. 
+One day,when Miss Trunchbull visits the class and 
+finds a newt in her glass of water, she accuses Matilda 
+of playing a prank on her and threatens to expel her. 
+Suddenly, the glass falls over and the newt lands on 
+Miss Trunchbull, who is now angrier than ever. Everyone has 
+seen that Matilda has not nmoved from her seat. Then, how did 
+the glass fall? 
+Roald Dahl wasa 
+British fighter pilot. He 
+is famous for writing 
+stories, books and poems for 
+children. His stories often take 
+a humorous look at society 
+and feature brave children 
+who encounter different 
+kinds of adults. Some of his 
+famous works are Charlie and 
+the Chocolate Factory, James 
+and the Giant Peach and The 
+Witches. 
+1 Matilda did not join the rush to get out of the classroom. 
+After the other children had all disappeared, she remained 
+at her desk, quiet and thoughtful. She knew she had to tell 
+somebody about what happened with the glass. She couldn't 
+possibly keep a gigantic secret like that bottled up inside 
+her. What she needed was just one person, one wise and 
+sympathetic grown-up who could help her to understand the 
+meaning of this extraordinary happening. 
+-Activity 1 
+Vgifted: having great 
+ability in a particular 
+subject or activity 
+l: SEL,  Life Skills, Digital 
+"" newt:a small| 
+animal-with a long...",2025-11-08 20:21:23
